@@ -1,3 +1,41 @@
+## Implementation Notes
+
+## Diff Strategy
+
+The application compares the current form state against the original loaded state and only includes modified fields in mutation payloads.
+
+If no changes are detected, no mutations are executed.
+
+## Mutation Conditions
+
+### Product Update Mutation
+
+Executed when any of the following fields change:
+
+* title
+* vendor
+* productType
+* description
+* tags
+* status
+
+### Variant Update Mutation
+
+Executed only when SKU changes.
+
+### MetafieldsSet Mutation
+
+Executed only when sibling products are modified.
+
+## Additional Features
+
+* Shared cross-tab state
+* Global Save/Discard
+* Lazy-loaded sibling products tab
+* Validation banner handling
+* Admin Action extension navigation
+* E01–E09 error handling
+
 # Shopify App Template - React Router
 
 This is a template for building a [Shopify app](https://shopify.dev/docs/apps/getting-started) using [React Router](https://reactrouter.com/). It was forked from the [Shopify Remix app template](https://github.com/Shopify/shopify-app-template-remix) and converted to React Router.
