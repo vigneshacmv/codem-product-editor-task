@@ -471,6 +471,7 @@ export default function ProductEdit() {
     }
     if (fetcher.data?.success) {
       setOriginalState(structuredClone(formState));
+      setValidationError("");
     } 
 // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fetcher.data]);
